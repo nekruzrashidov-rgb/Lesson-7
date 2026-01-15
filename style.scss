@@ -1,0 +1,229 @@
+* {
+    margin: 0;
+}
+
+@for $i from 1 through 1000 {
+    .w-#{$i} {
+        width: $i * 10px;
+    }
+
+    .h-#{$i} {
+        height: $i * 10px;
+    }
+
+    .p-#{$i} {
+        padding: $i * 4px;
+    }
+
+    .radius-#{$i} {
+        border-radius: 28px;
+    }
+
+    .gap-#{$i} {
+        gap: $i * 4px;
+    }
+
+    .margin-#{$i} {
+        margin: $i * 10px;
+    }
+
+    .text-#{$i} {
+        font-size: $i * 10px;
+    }
+}
+
+$displays: flex, none, grid, block, inline, inline-block;
+$justifies: center, end, start, space-between, space-evenly, space-around;
+$alaign-items: center, end, start;
+$directions: row, column, row-reverse, column-reverse;
+
+@each $display in $displays {
+    .#{$display} {
+        display: $display;
+    }
+}
+
+@each $justify in $justifies {
+    .#{$justify} {
+        justify-content: $justify;
+    }
+}
+
+@each $align-item in $alaign-items {
+    .#{$align-item} {
+        $align-items: $align-item;
+    }
+}
+
+@each $direction in $directions {
+    .#{$direction} {
+        direction: $directions;
+    }
+}
+
+$colors: (
+    surkh: red,
+    zard: yellow,
+    kabud: blue,
+    sabz: green,
+    gulobi: pink,
+    safed: white,
+    siyoh: black,
+    osmoni: skyblue,
+);
+
+@each $key, $value in $colors {
+    .text-#{$key} {
+        color: $value;
+    }
+
+    .bg-#{$key} {
+        background-color: $value;
+    }
+}
+
+.pp1 {
+    background-color: #FAF6F2;
+    padding: 10px;
+    height: 20px;
+    border-radius: 20px;
+    margin-top: 20px;
+}
+
+.pp2 {
+    @extend .pp1;
+    background-color: #4D8F76;
+    color: white;
+}
+
+.img1 {
+    display: none;
+}
+.img4{
+    display: none;
+}
+
+@media(max-width: 520px) {
+    .box2 {
+        display: none;
+    }
+
+    .img1 {
+        display: block;
+    }
+
+    .box1 {
+        width: 400px;
+        justify-content: space-between;
+    }
+
+    a {
+        display: none;
+    }
+
+    .tops{
+        width: -200px;
+        padding: 10px 0px;
+
+    
+    }
+
+    .top2 {
+        margin-left: -300px;
+        width: 350px;
+    }
+
+    .box4 {
+        flex-direction: column;
+        width: 350px;
+    }
+
+    .imgs1 {
+        display: none;
+    }
+
+    .imgs2 {
+        display: none;
+    }
+    .box8{
+        flex-direction: column;
+    }
+    .box50{
+        flex-direction: column-reverse;
+    }
+    .tavaq{
+        display: none;
+    }
+    .text-6{
+        width: 350px;
+      
+    }
+    .box5{
+          
+          padding: 20px;
+    }
+    .box10{
+        flex-direction: column;
+    }
+    .img2{
+        display: none;
+    }
+    .box16{
+        flex-direction: column;
+        padding: -20px;
+    }
+    .box13{
+        flex-direction: column;
+        gap: 20px;
+    }
+    .img3{
+        display: none;
+    }
+    .box17{
+        flex-direction: column;
+        padding-left: 100px;
+    }
+    .box19{
+        flex-direction: column;
+    }
+    .box20{
+        flex-direction: column;
+        text-align: center;
+        padding-left: 20px;
+        
+    }
+    .box21{
+        padding-bottom: 40px;
+    }
+    .box22{
+        flex-direction: column;
+        width: 350px;
+    }
+    .box23{
+        width: 450px;
+    }
+    .img4{
+        display: block;
+    }
+    .box24{
+        display: none;
+    }
+    .boxx1{
+        flex-direction: column;
+        padding-left: -20px;
+    }
+    .boxx2{
+        flex-direction: column;
+        padding: 20px;
+        padding-left: -50px;
+    }
+    .boxx6{
+        flex-direction: column;
+    }
+    .boxx9{
+        flex-direction: column;
+    }
+    .boxx11{
+        flex-direction: column;
+    }
+}
